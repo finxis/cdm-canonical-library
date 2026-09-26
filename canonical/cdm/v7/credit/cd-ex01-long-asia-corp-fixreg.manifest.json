@@ -7,7 +7,7 @@
   "name": "CDS Long Asia Corp Fixed Regular Payment Schedule",
   "slug": "cd-ex01-long-asia-corp-fixreg",
   "family": "Single-name",
-  "description": "A type of CDS on a single name corportate debt.",
+  "description": "A type of CDS on a single name corporate debt.",
   "provenance": "as-published",
   "derivedFrom": null,
   "provenanceNote": null,

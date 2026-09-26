@@ -4,7 +4,7 @@
   "version": "v7",
   "productClass": "Credit",
   "subProduct": "cdindex-ex02-iTraxx",
-  "name": "CDX ITRAXX",
+  "name": "CDX iTraxx",
   "slug": "cdindex-ex02-iTraxx",
   "family": "Index",
   "description": "A type of CDS on the ITRAXX index.",

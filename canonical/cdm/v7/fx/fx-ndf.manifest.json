@@ -7,7 +7,7 @@
   "name": "FX NDF",
   "slug": "fx-ndf",
   "family": "Spot & forwards",
-  "description": "A type of foreign exchange transaction involving a convertable currency and a non-convertible currency and where settlement will occur in the convertible currency.",
+  "description": "A type of foreign exchange transaction involving a convertible currency and a non-convertible currency and where settlement will occur in the convertible currency.",
   "provenance": "as-published",
   "derivedFrom": null,
   "provenanceNote": null,

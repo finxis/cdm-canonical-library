@@ -7,7 +7,7 @@
   "name": "Equity Swap Short Form Interestleg Driving Schedule Dates",
   "slug": "eqs-ex10-short-form-interestLeg-driving-schedule-dates",
   "family": "Swaps",
-  "description": "An equtiy swap where the interest rate leg drives the schedule.",
+  "description": "An equity swap where the interest rate leg drives the schedule.",
   "provenance": "as-published",
   "derivedFrom": null,
   "provenanceNote": null,

@@ -7,7 +7,7 @@
   "name": "CDS Short US Corp Fixed Regular Payment Schedule Recovery Factor",
   "slug": "cd-ex16-short-us-corp-fixreg-recovery-factor",
   "family": "Single-name",
-  "description": "A type of CDS single name on US corporate with fixed payement schedule and recovery factor.",
+  "description": "A type of CDS single name on US corporate with fixed payment schedule and recovery factor.",
   "provenance": "as-published",
   "derivedFrom": null,
   "provenanceNote": null,
