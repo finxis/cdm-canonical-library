@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex01-single-underlyer-execution-long-form",
+  "name": "Equity Swap Single Underlyer Execution Long Form",
+  "slug": "eqs-ex01-single-underlyer-execution-long-form",
+  "family": "Swaps",
+  "description": "An equity swap with one underlier.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-products-equity/eqs-ex01-single-underlyer-execution-long-form.json",
+  "taxonomy": "Equity:Swap:PriceReturnBasicPerformance:SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/equity/eqs-ex01-single-underlyer-execution-long-form.json",
+  "spec": null,
+  "id": "cdm:v6:eqs-ex01-single-underlyer-execution-long-form"
+}

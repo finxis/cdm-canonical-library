@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Credit",
+  "subProduct": "cd-ex19-cdx-index-option-pred-clearing",
+  "name": "CDX Index Option Predetermined Clearing",
+  "slug": "cd-ex19-cdx-index-option-pred-clearing",
+  "family": "Swaptions",
+  "description": "A type of CDS option on an index with predetermined clearing.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-incomplete-products-credit-derivatives/cd-ex19-cdx-index-option-pred-clearing.json",
+  "taxonomy": "CreditDefaultSwaption",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/credit/cd-ex19-cdx-index-option-pred-clearing.json",
+  "spec": null,
+  "id": "cdm:v6:cd-ex19-cdx-index-option-pred-clearing"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Credit",
+  "subProduct": "cd-ex13-long-asia-sov-fixreg",
+  "name": "CDS Long Asia Sovereign Fixed Regular Payment Schedule",
+  "slug": "cd-ex13-long-asia-sov-fixreg",
+  "family": "Single-name",
+  "description": "A type of CDS single name on asia sovereign with fixed payment schedule.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-credit-derivatives/cd-ex13-long-asia-sov-fixreg.json",
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/credit/cd-ex13-long-asia-sov-fixreg.json",
+  "spec": null,
+  "id": "cdm:v6:cd-ex13-long-asia-sov-fixreg"
+}

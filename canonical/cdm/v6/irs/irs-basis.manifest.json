@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-basis",
+  "name": "IRS Basis Swap",
+  "slug": "irs-basis",
+  "family": "Cross-currency",
+  "description": "A type of interest rate swap where both legs pay a float rate of interest based on a spread to an index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-interest-rate-derivatives/ird-ex55-muni-basis-swap.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/irs/irs-basis.json",
+  "spec": null,
+  "id": "cdm:v6:irs-basis"
+}

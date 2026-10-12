@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Equity",
+  "subProduct": "trs-ex05-single-equity-with-calculation-parameters",
+  "name": "TRS Single Equity With Calculation Parameters",
+  "slug": "trs-ex05-single-equity-with-calculation-parameters",
+  "family": "Swaps",
+  "description": "A total return swap on a single equity.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-equity-swaps/trs-ex05-single-equity-with-calculation-parameters.json",
+  "taxonomy": "TotalReturnSwap",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/equity/trs-ex05-single-equity-with-calculation-parameters.json",
+  "spec": null,
+  "id": "cdm:v6:trs-ex05-single-equity-with-calculation-parameters"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex08-composite-basket-long-form-separate-spreads",
+  "name": "Equity Swap Composite Basket Long Form Separate Spreads",
+  "slug": "eqs-ex08-composite-basket-long-form-separate-spreads",
+  "family": "Swaps",
+  "description": "An equity swap on an underlying basket where separate spread are applied to the basket components.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-incomplete-products-equity-swaps/eqs-ex08-composite-basket-long-form-separate-spreads.json",
+  "taxonomy": "Equity:Swap:PriceReturnBasicPerformance:Basket",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/equity/eqs-ex08-composite-basket-long-form-separate-spreads.json",
+  "spec": null,
+  "id": "cdm:v6:eqs-ex08-composite-basket-long-form-separate-spreads"
+}

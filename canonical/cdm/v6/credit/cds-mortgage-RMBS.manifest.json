@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Credit",
+  "subProduct": "cds-mortgage-RMBS",
+  "name": "CDS Mortgage RMBS",
+  "slug": "cds-mortgage-RMBS",
+  "family": "Single-name",
+  "description": "A type of CDS single name on a residential mortgage backed security.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-credit-derivatives/cds-mortgage-RMBS.json",
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/credit/cds-mortgage-RMBS.json",
+  "spec": null,
+  "id": "cdm:v6:cds-mortgage-RMBS"
+}

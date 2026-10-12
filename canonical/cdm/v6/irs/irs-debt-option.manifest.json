@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-debt-option",
+  "name": "IRS Debt Option",
+  "slug": "irs-debt-option",
+  "family": "Options & forwards",
+  "description": "A type of interest rate swap where one party holds an option tied to underlying debt.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-bond-options/cb-option-2.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/irs/irs-debt-option.json",
+  "spec": null,
+  "id": "cdm:v6:irs-debt-option"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-fixedfloat-ois",
+  "name": "IRS Fixed-Float OIS",
+  "slug": "irs-fixedfloat-ois",
+  "family": "Swaps",
+  "description": "A type of fixed-float swap where the floating leg is based on an overnight index rate.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-interest-rate-derivatives/ird-ex07c-ois-swap.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/irs/irs-fixedfloat-ois.json",
+  "spec": null,
+  "id": "cdm:v6:irs-fixedfloat-ois"
+}

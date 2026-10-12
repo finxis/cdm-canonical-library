@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex06-single-index-long-form",
+  "name": "Equity Swap Single Index Long Form",
+  "slug": "eqs-ex06-single-index-long-form",
+  "family": "Swaps",
+  "description": "An equity swap based on a single index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-products-equity/eqs-ex06-single-index-long-form.json",
+  "taxonomy": "Equity:Swap:PriceReturnBasicPerformance:SingleIndex",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/equity/eqs-ex06-single-index-long-form.json",
+  "spec": null,
+  "id": "cdm:v6:eqs-ex06-single-index-long-form"
+}

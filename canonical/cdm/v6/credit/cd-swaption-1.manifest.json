@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Credit",
+  "subProduct": "cd-swaption-1",
+  "name": "CDS Swaption 1",
+  "slug": "cd-swaption-1",
+  "family": "Swaptions",
+  "description": "A type of option on a CDS.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-incomplete-products-credit-derivatives/cd-swaption-1.json",
+  "taxonomy": "CreditDefaultSwaption",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/credit/cd-swaption-1.json",
+  "spec": null,
+  "id": "cdm:v6:cd-swaption-1"
+}

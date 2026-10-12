@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "v6",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex18-pan-asia-interdealer-index-swap-short-form",
+  "name": "Pan Asia Interdealer Index Swap Short Form",
+  "slug": "eqs-ex18-pan-asia-interdealer-index-swap-short-form",
+  "family": "Swaps",
+  "description": "",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 \u2014 rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-12-products-equity/eqs-ex18-pan-asia-interdealer-index-swap-short-form.json",
+  "taxonomy": "EquitySwap_TotalReturnBasicPerformance_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/cdm/v6/equity/eqs-ex18-pan-asia-interdealer-index-swap-short-form.json",
+  "spec": null,
+  "id": "cdm:v6:eqs-ex18-pan-asia-interdealer-index-swap-short-form"
+}
