@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cd-ex04-short-aussie-corp-fixreg",
+  "name": "CDS Short Aussie Corp Fixed Regular Payment Schedule",
+  "slug": "cd-ex04-short-aussie-corp-fixreg",
+  "family": "Single-name",
+  "description": "A type of CDS single name on australian corporate with fixed payment schedule.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cd-ex04-short-aussie-corp-fixreg.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cd-ex04-short-aussie-corp-fixreg"
+}

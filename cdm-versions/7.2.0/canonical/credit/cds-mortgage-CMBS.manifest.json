@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cds-mortgage-CMBS",
+  "name": "CDS Mortgage CMBS",
+  "slug": "cds-mortgage-CMBS",
+  "family": "Single-name",
+  "description": "A type of CDS single name on a commercial mortgage backed security.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cds-mortgage-CMBS.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cds-mortgage-CMBS"
+}

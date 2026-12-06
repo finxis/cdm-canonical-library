@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Equity",
+  "subProduct": "listed-equity",
+  "name": "Listed Equity",
+  "slug": "listed-equity",
+  "family": "Listed",
+  "description": "An equity listed on a exchange.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/listed-equity.json",
+  "spec": "specs/equity/product-spec.fix-equity.json",
+  "id": "cdm:6.29.0:listed-equity"
+}

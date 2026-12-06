@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "trs-ex04-index-ios",
+  "name": "TRS Index IOS",
+  "slug": "trs-ex04-index-ios",
+  "family": "Swaps",
+  "description": "A total return swap on an index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "Equity:Swap:PriceReturnBasicPerformance:SingleIndex",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/trs-ex04-index-ios.json",
+  "spec": null,
+  "id": "cdm:7.2.0:trs-ex04-index-ios"
+}

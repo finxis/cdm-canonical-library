@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex17-cfd",
+  "name": "Equity Swap CFD",
+  "slug": "eqs-ex17-cfd",
+  "family": "Swaps",
+  "description": "An equity swap contract for difference.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "EQCFD",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/eqs-ex17-cfd.json",
+  "spec": null,
+  "id": "cdm:7.2.0:eqs-ex17-cfd"
+}

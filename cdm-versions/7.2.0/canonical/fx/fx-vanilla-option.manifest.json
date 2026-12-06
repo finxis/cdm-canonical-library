@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Foreign Exchange",
+  "subProduct": "fx-vanilla-option",
+  "name": "FX Vanilla Option",
+  "slug": "fx-vanilla-option",
+  "family": "Options",
+  "description": "An FX vanilla options is a basic option where one party has the right to purchase or sell the underlyng FX spot depending the market price relative to the strike price on expiration date or during the exercise period.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/fx/fx-vanilla-option.json",
+  "spec": "specs/fx/product-spec.fx-vanilla-option.json",
+  "id": "cdm:7.2.0:fx-vanilla-option"
+}

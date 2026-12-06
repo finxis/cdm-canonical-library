@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cd-swaption-2",
+  "name": "CDS Swaption 2",
+  "slug": "cd-swaption-2",
+  "family": "Swaptions",
+  "description": "A type of option on a CDS.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwaption",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cd-swaption-2.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cd-swaption-2"
+}

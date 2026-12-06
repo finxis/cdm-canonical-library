@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Foreign Exchange",
+  "subProduct": "fx-ndo",
+  "name": "FX NDO",
+  "slug": "fx-ndo",
+  "family": "Spot & forwards",
+  "description": "An FX Non-Deliverable option is an option on a currency pair where one of the currencies is non-convertible.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-products-fx/fx-ex11-non-deliverable-option.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/fx/fx-ndo.json",
+  "spec": null,
+  "id": "cdm:6.29.0:fx-ndo"
+}

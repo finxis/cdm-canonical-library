@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex19-european-interdealer-fair-value-share-swap-short-form",
+  "name": "Equity Swap European Interdealer Fair Value Share Swap Short Form",
+  "slug": "eqs-ex19-european-interdealer-fair-value-share-swap-short-form",
+  "family": "Swaps",
+  "description": "An equity swap on a european interdealer fair value share.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "Equity:Swap:PriceReturnBasicPerformance:SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/eqs-ex19-european-interdealer-fair-value-share-swap-short-form.json",
+  "spec": null,
+  "id": "cdm:7.2.0:eqs-ex19-european-interdealer-fair-value-share-swap-short-form"
+}

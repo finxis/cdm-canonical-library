@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Foreign Exchange",
+  "subProduct": "fx-swap",
+  "name": "FX Swap",
+  "slug": "fx-swap",
+  "family": "Spot & forwards",
+  "description": "An FX swap transaction is where the counterparties agree to two FX transaction on two separate dates, typically the spot date and another forward date.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/fx/fx-swap.json",
+  "spec": "specs/fx/product-spec.fx-swap.json",
+  "id": "cdm:7.2.0:fx-swap"
+}

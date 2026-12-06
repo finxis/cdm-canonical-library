@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cds-ELCDS-ReferenceObligation",
+  "name": "CDS European Loan Credit Referenceobligation",
+  "slug": "cds-ELCDS-ReferenceObligation",
+  "family": "Single-name",
+  "description": "A type of CDS single name on a european loan credit obligation.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cds-ELCDS-ReferenceObligation.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cds-ELCDS-ReferenceObligation"
+}

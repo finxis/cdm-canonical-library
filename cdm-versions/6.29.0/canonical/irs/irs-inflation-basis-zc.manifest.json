@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-inflation-basis-zc",
+  "name": "IRS Inflation Basis Zero Coupon",
+  "slug": "irs-inflation-basis-zc",
+  "family": "Inflation",
+  "description": "A type of interest rate swap where the floating leg is linked to an inflation index and the fixed rate leg is a zero coupon.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-inflation-swaps/inflation-swap-ex10-float-v-float-BRL.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-inflation-basis-zc.json",
+  "spec": null,
+  "id": "cdm:6.29.0:irs-inflation-basis-zc"
+}

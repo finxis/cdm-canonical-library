@@ -1,0 +1,6 @@
+{
+  "versions": [
+    { "id": "7.2.0",  "tag": "v7", "label": "CDM 7", "cdmVersion": "7.2.0",  "default": true },
+    { "id": "6.26.1", "tag": "v6", "label": "CDM 6", "cdmVersion": "6.26.1" }
+  ]
+}

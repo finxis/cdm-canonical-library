@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-basis",
+  "name": "IRS Basis Swap",
+  "slug": "irs-basis",
+  "family": "Cross-currency",
+  "description": "A type of interest rate swap where both legs pay a float rate of interest based on a spread to an index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-basis.json",
+  "spec": "specs/irs/product-spec.irs-basis.json",
+  "id": "cdm:7.2.0:irs-basis"
+}

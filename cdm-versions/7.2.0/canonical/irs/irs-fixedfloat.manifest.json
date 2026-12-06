@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-fixedfloat",
+  "name": "IRS Fixed-Float",
+  "slug": "irs-fixedfloat",
+  "family": "Swaps",
+  "description": "A standard type of interest rate swap where one party pays a fixed rate and the other party pays a floating rate.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-fixedfloat.json",
+  "spec": "specs/irs/product-spec.irs-fixedfloat.json",
+  "id": "cdm:7.2.0:irs-fixedfloat"
+}

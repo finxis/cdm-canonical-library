@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-basis-ois",
+  "name": "IRS Basis OIS",
+  "slug": "irs-basis-ois",
+  "family": "Cross-currency",
+  "description": "A type of interest rate swap where both legs pay a float rate of interest and one leg is based on an overnight interest index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-basis-ois.json",
+  "spec": "specs/irs/product-spec.irs-basis-ois.json",
+  "id": "cdm:7.2.0:irs-basis-ois"
+}

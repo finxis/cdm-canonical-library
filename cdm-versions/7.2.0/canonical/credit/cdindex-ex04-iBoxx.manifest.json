@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cdindex-ex04-iBoxx",
+  "name": "CDS iBoxx Total Return Swap",
+  "slug": "cdindex-ex04-iBoxx",
+  "family": "Index",
+  "description": "A type of CDS total return swap on iBoxx index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_Index",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cdindex-ex04-iBoxx.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cdindex-ex04-iBoxx"
+}

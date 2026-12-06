@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-xccy-basis",
+  "name": "IRS Xccy Basis",
+  "slug": "irs-xccy-basis",
+  "family": "Cross-currency",
+  "description": "A basis swap in two different currencies.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-xccy-basis.json",
+  "spec": "specs/irs/product-spec.irs-xccy-basis.json",
+  "id": "cdm:7.2.0:irs-xccy-basis"
+}

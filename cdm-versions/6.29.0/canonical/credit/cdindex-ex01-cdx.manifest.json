@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Credit",
+  "subProduct": "cdindex-ex01-cdx",
+  "name": "CDX",
+  "slug": "cdindex-ex01-cdx",
+  "family": "Index",
+  "description": "A type of CDS on an index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-incomplete-products-credit-derivatives/cdindex-ex01-cdx.json",
+  "taxonomy": "CreditDefaultSwap_Index",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cdindex-ex01-cdx.json",
+  "spec": null,
+  "id": "cdm:6.29.0:cdindex-ex01-cdx"
+}

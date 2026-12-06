@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Foreign Exchange",
+  "subProduct": "fx-spot-forward",
+  "name": "FX Spot Forward",
+  "slug": "fx-spot-forward",
+  "family": "Spot & forwards",
+  "description": "An FX Spot or Forward trade is a transaction where both counterparties agree to exchange amounts in two different currencies on an agree date. The spot date is the standard settlement date, usually two days, and a forward is any day that is not spot.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/fx/fx-spot-forward.json",
+  "spec": "specs/fx/product-spec.fx-spot-forward.json",
+  "id": "cdm:7.2.0:fx-spot-forward"
+}

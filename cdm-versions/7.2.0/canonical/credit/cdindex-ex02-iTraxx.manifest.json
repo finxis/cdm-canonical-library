@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cdindex-ex02-iTraxx",
+  "name": "CDX iTraxx",
+  "slug": "cdindex-ex02-iTraxx",
+  "family": "Index",
+  "description": "A type of CDS on the ITRAXX index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_Index",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cdindex-ex02-iTraxx.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cdindex-ex02-iTraxx"
+}

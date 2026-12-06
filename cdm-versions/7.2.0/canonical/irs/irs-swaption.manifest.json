@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-swaption",
+  "name": "IRS Swaption",
+  "slug": "irs-swaption",
+  "family": "Options & forwards",
+  "description": "An option on an IRS swap.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-swaption.json",
+  "spec": "specs/irs/product-spec.irs-swaption.json",
+  "id": "cdm:7.2.0:irs-swaption"
+}

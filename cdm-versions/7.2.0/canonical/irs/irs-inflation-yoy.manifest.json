@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-inflation-yoy",
+  "name": "IRS Inflation YOY",
+  "slug": "irs-inflation-yoy",
+  "family": "Inflation",
+  "description": "An interest rate swap based on inflation index as measured year-over-year.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-inflation-yoy.json",
+  "spec": "specs/irs/product-spec.irs-inflation-yoy.json",
+  "id": "cdm:7.2.0:irs-inflation-yoy"
+}

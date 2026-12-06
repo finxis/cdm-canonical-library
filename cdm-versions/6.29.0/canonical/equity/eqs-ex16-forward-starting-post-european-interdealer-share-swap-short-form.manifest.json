@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex16-forward-starting-post-european-interdealer-share-swap-short-form",
+  "name": "Equity Swap Forward Starting Post European Interdealer Share Swap Short Form",
+  "slug": "eqs-ex16-forward-starting-post-european-interdealer-share-swap-short-form",
+  "family": "Forwards",
+  "description": "An equity swap with forward start on european interdealer share.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-incomplete-products-equity-swaps/eqs-ex16-forward-starting-post-european-interdealer-share-swap-short-form.json",
+  "taxonomy": "EquitySwap_TotalReturnBasicPerformance_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/eqs-ex16-forward-starting-post-european-interdealer-share-swap-short-form.json",
+  "spec": null,
+  "id": "cdm:6.29.0:eqs-ex16-forward-starting-post-european-interdealer-share-swap-short-form"
+}

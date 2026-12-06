@@ -1,0 +1,29 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Foreign Exchange",
+  "subProduct": "fx-ndf",
+  "name": "FX NDF",
+  "slug": "fx-ndf",
+  "family": "Spot & forwards",
+  "description": "A type of foreign exchange transaction involving a convertible currency and a non-convertible currency and where settlement will occur in the convertible currency.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [
+    "new",
+    "cancel",
+    "correct",
+    "settlement"
+  ],
+  "tags": [
+    "fx",
+    "ndf",
+    "non-deliverable"
+  ],
+  "canonical": "canonical/fx/fx-ndf.json",
+  "spec": "specs/fx/product-spec.fx-ndf.json",
+  "id": "cdm:7.2.0:fx-ndf"
+}

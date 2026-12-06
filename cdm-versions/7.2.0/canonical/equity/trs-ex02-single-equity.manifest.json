@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "trs-ex02-single-equity",
+  "name": "Total Return Swap Single Equity",
+  "slug": "trs-ex02-single-equity",
+  "family": "Swaps",
+  "description": "A total return swap on a single underlying equity.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "TotalReturnSwap",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/trs-ex02-single-equity.json",
+  "spec": null,
+  "id": "cdm:7.2.0:trs-ex02-single-equity"
+}

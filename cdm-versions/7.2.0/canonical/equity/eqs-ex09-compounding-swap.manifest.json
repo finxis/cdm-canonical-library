@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex09-compounding-swap",
+  "name": "Equity Swap Compounding Swap",
+  "slug": "eqs-ex09-compounding-swap",
+  "family": "Swaps",
+  "description": "An equity swap with compounding interest.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "EquitySwap_PriceReturnBasicPerformance_Index",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/eqs-ex09-compounding-swap.json",
+  "spec": null,
+  "id": "cdm:7.2.0:eqs-ex09-compounding-swap"
+}

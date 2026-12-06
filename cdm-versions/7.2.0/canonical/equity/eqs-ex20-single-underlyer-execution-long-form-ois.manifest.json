@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex20-single-underlyer-execution-long-form-ois",
+  "name": "Equity Swap Single Underlyer Execution Long Form Ois",
+  "slug": "eqs-ex20-single-underlyer-execution-long-form-ois",
+  "family": "Swaps",
+  "description": "An equity swap on a single underlyer.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "Equity:Swap:PriceReturnBasicPerformance:SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/eqs-ex20-single-underlyer-execution-long-form-ois.json",
+  "spec": null,
+  "id": "cdm:7.2.0:eqs-ex20-single-underlyer-execution-long-form-ois"
+}

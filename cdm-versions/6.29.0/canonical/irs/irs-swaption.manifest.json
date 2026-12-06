@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-swaption",
+  "name": "IRS Swaption",
+  "slug": "irs-swaption",
+  "family": "Options & forwards",
+  "description": "An option on an IRS swap.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-products-rates/ird-ex10-euro-swaption-relative-usi.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-swaption.json",
+  "spec": null,
+  "id": "cdm:6.29.0:irs-swaption"
+}

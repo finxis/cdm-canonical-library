@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-fixedfloat",
+  "name": "IRS Fixed-Float",
+  "slug": "irs-fixedfloat",
+  "family": "Swaps",
+  "description": "A standard type of interest rate swap where one party pays a fixed rate and the other party pays a floating rate.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-12-products-rates/ird-ex40-rfr-avg-swap-obs-period-shift.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-fixedfloat.json",
+  "spec": null,
+  "id": "cdm:6.29.0:irs-fixedfloat"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Credit",
+  "subProduct": "cds-index-tranche",
+  "name": "CDS Index Tranche",
+  "slug": "cds-index-tranche",
+  "family": "Tranche",
+  "description": "A type of CDS on an index tranche.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-incomplete-products-credit-derivatives/cds-index-tranche.json",
+  "taxonomy": "CreditDefaultSwap_IndexTranche",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cds-index-tranche.json",
+  "spec": null,
+  "id": "cdm:6.29.0:cds-index-tranche"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cd-ex02-short-asia-corp-fixreg",
+  "name": "CDS Short Asia Corp Fixed Regular Payment Schedule",
+  "slug": "cd-ex02-short-asia-corp-fixreg",
+  "family": "Single-name",
+  "description": "A type of CDS single name asia corporte with fixed payment schedule.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cd-ex02-short-asia-corp-fixreg.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cd-ex02-short-asia-corp-fixreg"
+}

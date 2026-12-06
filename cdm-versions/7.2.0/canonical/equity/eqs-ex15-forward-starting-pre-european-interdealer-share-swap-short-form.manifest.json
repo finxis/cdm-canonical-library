@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex15-forward-starting-pre-european-interdealer-share-swap-short-form",
+  "name": "Forward Starting Pre European Interdealer Share Swap Short Form",
+  "slug": "eqs-ex15-forward-starting-pre-european-interdealer-share-swap-short-form",
+  "family": "Forwards",
+  "description": "",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "EquitySwap_TotalReturnBasicPerformance_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/eqs-ex15-forward-starting-pre-european-interdealer-share-swap-short-form.json",
+  "spec": null,
+  "id": "cdm:7.2.0:eqs-ex15-forward-starting-pre-european-interdealer-share-swap-short-form"
+}

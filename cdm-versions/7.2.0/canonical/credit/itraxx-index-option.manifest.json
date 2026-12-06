@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "itraxx-index-option",
+  "name": "CDS iTraxx Index Option",
+  "slug": "itraxx-index-option",
+  "family": "Swaptions",
+  "description": "A type of option on a CDS iTraxx index.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwaption",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/itraxx-index-option.json",
+  "spec": null,
+  "id": "cdm:7.2.0:itraxx-index-option"
+}

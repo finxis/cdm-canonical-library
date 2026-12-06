@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Credit",
+  "subProduct": "cd-ex18-standard-north-american-corp",
+  "name": "CDS Standard North American Corp",
+  "slug": "cd-ex18-standard-north-american-corp",
+  "family": "Single-name",
+  "description": "A type of CDS single name on north americal corporate.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-13-products-credit-derivatives/cd-ex18-standard-north-american-corp.json",
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cd-ex18-standard-north-american-corp.json",
+  "spec": null,
+  "id": "cdm:6.29.0:cd-ex18-standard-north-american-corp"
+}

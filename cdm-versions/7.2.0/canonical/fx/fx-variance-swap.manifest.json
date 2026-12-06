@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Foreign Exchange",
+  "subProduct": "fx-variance-swap",
+  "name": "FX Variance Swap",
+  "slug": "fx-variance-swap",
+  "family": "Spot & forwards",
+  "description": "An FX variance swap is a contract where the counterparties agree to a payoff based on the realized variance against the strike variance.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/fx/fx-variance-swap.json",
+  "spec": "specs/fx/product-spec.fx-variance-swap.json",
+  "id": "cdm:7.2.0:fx-variance-swap"
+}

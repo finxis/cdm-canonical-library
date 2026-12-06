@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Credit",
+  "subProduct": "cds-loan-SecuredList",
+  "name": "CDS Loan Secured List",
+  "slug": "cds-loan-SecuredList",
+  "family": "Single-name",
+  "description": "A type of CDS single name on a loan secured list.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-incomplete-products-credit-derivatives/cds-loan-SecuredList.json",
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cds-loan-SecuredList.json",
+  "spec": null,
+  "id": "cdm:6.29.0:cds-loan-SecuredList"
+}

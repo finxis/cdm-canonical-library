@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cd-ex07-2003-long-euro-corp-fixreg",
+  "name": "CDS 2003 Long Euro Corp Fixed Regular Payment Schedule",
+  "slug": "cd-ex07-2003-long-euro-corp-fixreg",
+  "family": "Single-name",
+  "description": "A type of CDS single name euro corporate with fixed payment schedule.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cd-ex07-2003-long-euro-corp-fixreg.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cd-ex07-2003-long-euro-corp-fixreg"
+}

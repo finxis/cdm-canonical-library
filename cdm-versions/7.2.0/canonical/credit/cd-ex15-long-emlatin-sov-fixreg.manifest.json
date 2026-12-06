@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cd-ex15-long-emlatin-sov-fixreg",
+  "name": "CDS Long EM Latam Sovereign Fixed Regular Payment Schedule",
+  "slug": "cd-ex15-long-emlatin-sov-fixreg",
+  "family": "Single-name",
+  "description": "A type of CDS signle name on emerging market latam sovereign with fixed payment schedule.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cd-ex15-long-emlatin-sov-fixreg.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cd-ex15-long-emlatin-sov-fixreg"
+}

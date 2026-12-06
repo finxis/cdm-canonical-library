@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cds-custom-basket",
+  "name": "CDS Custom Basket",
+  "slug": "cds-custom-basket",
+  "family": "Basket",
+  "description": "A type of CDS on a custom basket of securities.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_Basket",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cds-custom-basket.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cds-custom-basket"
+}

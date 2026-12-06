@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Credit",
+  "subProduct": "cd-ex16-short-us-corp-fixreg-recovery-factor",
+  "name": "CDS Short US Corp Fixed Regular Payment Schedule Recovery Factor",
+  "slug": "cd-ex16-short-us-corp-fixreg-recovery-factor",
+  "family": "Single-name",
+  "description": "A type of CDS single name on US corporate with fixed payment schedule and recovery factor.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "CreditDefaultSwap_SingleName",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/credit/cd-ex16-short-us-corp-fixreg-recovery-factor.json",
+  "spec": null,
+  "id": "cdm:7.2.0:cd-ex16-short-us-corp-fixreg-recovery-factor"
+}

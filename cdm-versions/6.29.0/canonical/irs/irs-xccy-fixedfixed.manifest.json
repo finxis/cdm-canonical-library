@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "6.29.0",
+  "productClass": "Interest Rate",
+  "subProduct": "irs-xccy-fixedfixed",
+  "name": "IRS Xccy Fixed-Fixed",
+  "slug": "irs-xccy-fixedfixed",
+  "family": "Cross-currency",
+  "description": "A swap where both legs pay fixed rate in two different currencies.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": "CDM 6.29.0 — rosetta-source/src/main/resources/ingest/output/fpml-confirmation-to-trade-state/fpml-5-10-products-rates/ird-xccy-fixed-swap-uti.json",
+  "taxonomy": null,
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/irs/irs-xccy-fixedfixed.json",
+  "spec": null,
+  "id": "cdm:6.29.0:irs-xccy-fixedfixed"
+}

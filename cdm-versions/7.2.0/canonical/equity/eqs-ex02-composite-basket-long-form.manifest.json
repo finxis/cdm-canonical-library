@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "eqs-ex02-composite-basket-long-form",
+  "name": "Equity Swap Composite Basket Long Form",
+  "slug": "eqs-ex02-composite-basket-long-form",
+  "family": "Swaps",
+  "description": "An equity swap on an underlying basket.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "Equity:Swap:PriceReturnBasicPerformance:Basket",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/eqs-ex02-composite-basket-long-form.json",
+  "spec": null,
+  "id": "cdm:7.2.0:eqs-ex02-composite-basket-long-form"
+}

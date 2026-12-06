@@ -1,0 +1,20 @@
+{
+  "schema": "cdm-product/2",
+  "source": "CDM",
+  "version": "7.2.0",
+  "productClass": "Equity",
+  "subProduct": "trs-ex05-single-equity-with-calculation-parameters",
+  "name": "TRS Single Equity With Calculation Parameters",
+  "slug": "trs-ex05-single-equity-with-calculation-parameters",
+  "family": "Swaps",
+  "description": "A total return swap on a single equity.",
+  "provenance": "as-published",
+  "derivedFrom": null,
+  "provenanceNote": null,
+  "taxonomy": "TotalReturnSwap",
+  "lifecycleEvents": [],
+  "tags": [],
+  "canonical": "canonical/equity/trs-ex05-single-equity-with-calculation-parameters.json",
+  "spec": null,
+  "id": "cdm:7.2.0:trs-ex05-single-equity-with-calculation-parameters"
+}
